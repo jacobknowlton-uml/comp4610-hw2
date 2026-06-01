@@ -1,5 +1,11 @@
-/* Jacob Knowlton - HW2 */
-/* Starter code provided but expanded on for assignment. */
+/*
+File: pacific.css
+GUI Assignment: Style a Site with External CSS - HW2
+Jacob Knowlton, UMass Lowell Computer Science, jacob_knowlton@student.uml.edu
+June 1, 2026
+Starter css code provided for assignment. Modified to mimic the screenshots provided.
+Added functionality to work in multiple views. Overall better accessibility for users. 
+*/
 
 header, hgroup, nav, footer, figure, figcaption, aside, section, article {
 	display: block;
