@@ -1,0 +1,118 @@
+/* Jacob Knowlton - HW2 */
+
+header, hgroup, nav, footer, figure, figcaption, aside, section, article {
+	display: block;
+}
+
+/* Background colors, image */
+body {
+	background-color: #00569f;
+	background-image: url(ptrbackground.jpg);
+	background-repeat: repeat-x;
+	color: #666666;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Sunset image header */
+header {
+	background-color: #000033;
+	background-image: url(sunset.jpg);
+	background-repeat: no-repeat;
+	background-position: right;
+	color: #ffffff;
+}
+
+/* Center wrapper */
+#wrapper {
+	width: 80%;
+	min-width: 600px;
+	margin: 0 auto;
+	background-color: #90c7e3;
+}
+
+/* Navigation on left side */
+nav {
+	float: left;
+	width: 160px;
+	padding: 20px;
+	font-weight: bold;
+}
+
+/* Gets rid of bullets from nav */
+nav ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	font-size: 1.2em;
+}
+
+/* Link fixes */
+nav a {
+	text-decoration: none;
+	color: #000033;
+}
+
+nav a:visited {
+	color: #344873;
+}
+nav a:hover {
+	color: #FFFFFF;
+}
+
+/* White content area next to nav */
+#content {
+	background-color: #ffffff;
+	margin-left: 200px;
+	padding: 20px;
+}
+
+/* Puts main image on left */
+#content img {
+	float: left;
+	margin-right: 20px;
+	margin-bottom: 20px;
+}
+
+/* Custom bullets from gif */
+#content ul {
+	list-style-image: url(marker.gif);
+}
+
+/* Resort name */
+.resort {
+	color: #5c7fa3;
+	font-weight: bold;
+}
+
+h1 {
+	margin-bottom: 0;
+	padding: 10px;
+}
+
+h2 {
+	color: #3399CC;
+}
+
+h1,
+h2 {
+	font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Info can move under image */
+#contact {
+	font-size: 90%;
+	clear: both;
+}
+dt {
+	color: #000033;
+}
+
+/* Footer tweaked to match content and fixes text style */
+footer {
+	background-color: #ffffff;
+	margin-left: 200px;
+	padding: 20px;
+	font-family: Georgia, "Times New Roman", serif;
+	font-size: 80%;
+	font-style: italic;
+}
